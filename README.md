@@ -13,4 +13,4 @@ I turn big ideas into campaigns, systems, and worlds people feel, remember, and 
 - [**Portfolio & Services:**](https://anisroar.github.io/portfolio)
 - [**Telegram:**](https://t.me/anisroar)
 
-*THINK BIG. ROAR LOUDER.*
+*Time to ROAR.*

@@ -9,8 +9,8 @@ I turn big ideas into campaigns, systems, and worlds people feel, remember, and 
 - **The Favor Of Dawn** — an upcoming fantasy book where first light is more than a beginning, and every favor has a price.
 - **Creative Lab** — vibe-coding apps, 3D visuals, and documenting the entire building process.
 
-### 🌐 Connect & Explore
-- **Portfolio:** [anisroar.github.io/portfolio](https://anisroar.github.io/portfolio).
+### 🌐 Connect & Work With Me
+- **Portfolio & Services:** [anisroar.github.io/portfolio](https://anisroar.github.io/portfolio).
 - **Telegram:** [@anisroar](https://t.me/anisroar).
 
 *THINK BIG. ROAR LOUDER.*

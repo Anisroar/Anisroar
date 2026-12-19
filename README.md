@@ -10,7 +10,7 @@ I turn big ideas into campaigns, systems, and worlds people feel, remember, and 
 - **Creative Lab** — vibe-coding apps, 3D visuals, and documenting the entire building process.
 
 ### 🌐 Connect & Work With Me
-- **Portfolio & Services:** [anisroar.github.io/portfolio](https://anisroar.github.io/portfolio).
-- **Telegram:** [@anisroar](https://t.me/anisroar).
+- [**Portfolio & Services:**](https://anisroar.github.io/portfolio).
+- [**Telegram:**](https://t.me/anisroar).
 
 *THINK BIG. ROAR LOUDER.*
